@@ -27,4 +27,4 @@ While drafting, write the settled parts first. List the points the decision depe
 
 An accepted ADR records what was decided at the time. Fix typos and wording in place, as long as the edit doesn't change what was decided or why. To change a decision, write a new ADR, and set the old one's status to "Superseded by ADR NNNN".
 
-ADRs are mainly context for coding agents, but must be easy for a person to read. Keep them short ([ADR 0001](0001-command-line-interface.md) is about 280 words), use plain language, and explain any jargon. A reference to another ADR must match its wording. Cut any sentence the reader wouldn't miss.
+ADRs are mainly context for coding agents, but must be easy for a person to read. Keep them short ([ADR 0001](0001-command-line-interface.md) is about 280 words), use plain language, and explain any jargon. Cite only the earlier ADRs that constrain this one, and only the parts that do, without changing what they say. Cut any sentence the reader wouldn't miss.
