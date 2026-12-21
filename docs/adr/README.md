@@ -2,4 +2,6 @@
 
 These records explain the choices behind Conclave’s architecture, the alternatives considered, and what remains open.
 
-No decisions recorded yet.
+| ADR | Status |
+| --- | --- |
+| [0001 — Use a command-line interface](0001-command-line-interface.md) | Accepted |
