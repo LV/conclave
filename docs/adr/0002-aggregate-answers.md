@@ -20,6 +20,8 @@ If fewer than two models answer, or the aggregator fails, there is no combined a
 
 ## Why
 
+Combining answers was the project's premise, so no alternatives to an aggregator were considered.
+
 If the aggregator is also on the panel, a fresh session means it doesn't remember which answer it wrote. Without model names, it can't favor a model by reputation, and a random order doesn't suggest a ranking. Code, not a model, removes the names and shuffles the answers, so they reach the aggregator unchanged.
 
 With fewer than two answers there's nothing to combine, so the run fails rather than returning one model's answer as a combined result.
